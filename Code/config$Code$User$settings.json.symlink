@@ -222,4 +222,8 @@
     "editor.defaultFormatter": "redhat.vscode-yaml",
   },
   "cursor.composer.queueMessageDefaultBehavior": "stop-and-send",
+  "claudeCode.enableNewConversationShortcut": true,
+  "claudeCode.useCtrlEnterToSend": true,
+  "claudeCode.preferredLocation": "panel",
+  "claudeCode.initialPermissionMode": "plan",
 }

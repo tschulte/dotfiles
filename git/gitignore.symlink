@@ -17,3 +17,5 @@
 checkouts/
 profile-out*/
 gradle-user-home/
+
+**/.claude/settings.local.json
