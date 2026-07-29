@@ -73,6 +73,8 @@
 	textconv = git-pdftotext
 [difftool "pdf"]
 	cmd = git-diffpdf "$REMOTE" "$LOCAL"
+[diff "docx"]
+	textconv = git-docx2txt
 [difftool "excel"]
 	cmd = git-excel_cmp "$REMOTE" "$LOCAL"
 [rebase]

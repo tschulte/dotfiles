@@ -62,6 +62,7 @@ then
     texlive-langgerman \
     texlive-latexextra \
     texlive-latexrecommended \
+    texlive-mathscience \
     thunderbird \
     tigervnc \
     tk \

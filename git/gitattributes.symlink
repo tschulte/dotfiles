@@ -3,6 +3,7 @@
 *.xls binary diff=excel
 *.xlsx binary diff=excel
 *.pdf binary diff=pdf
+*.docx binary diff=docx
 
 *.png binary diff=image
 *.gif binary diff=image
