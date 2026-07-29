@@ -73,6 +73,7 @@ then
     unzip \
     visual-studio-code-bin \
     wireshark-qt \
+    xdg-desktop-portal-gnome \
     yad \
     yed \
     zip \
