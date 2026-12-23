@@ -226,4 +226,5 @@
   "claudeCode.useCtrlEnterToSend": true,
   "claudeCode.preferredLocation": "panel",
   "claudeCode.initialPermissionMode": "plan",
+  "claudeCode.useTerminal": true,
 }

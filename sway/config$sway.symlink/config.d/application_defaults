@@ -16,10 +16,15 @@ for_window [app_id="floating_shell_portrait"] floating enable, border pixel 1, s
 for_window [title="Picture in picture"] floating enable, sticky enable
 for_window [title="waybar_htop"] floating enable, resize set width 70 ppt height 70 ppt
 for_window [title="waybar_nmtui"] floating enable
+for_window [title="Network Displays"] floating enable
 for_window [title="Save File"] floating enable
 for_window [app_id="firefox" title="Firefox — Sharing Indicator"] kill
 for_window [app_id="chromium"] move container to workspace 3
-for_window [class="discord"] move container to workspace 2
+for_window [app_id="org.mozilla.Thunderbird"] move container to workspace 1
+for_window [app_id="org.keepassxc.KeePassXC"] move container to workspace 6
+for_window [app_id="discord"] move container to workspace 2
+for_window [title="WhatsApp Web"] move container to workspace 2
+for_window [title="Signal"] move container to workspace 2
 
 # Inhibit idle
 for_window [app_id="firefox"] inhibit_idle fullscreen

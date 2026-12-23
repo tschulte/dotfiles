@@ -42,3 +42,7 @@ exec_always nwg-drawer -r -c 7 -is 90 -mb 10 -ml 50 -mr 50 -mt 10
 
 exec dropbox
 exec discord
+exec signal
+exec chromium
+exec thunderbird
+exec keepassxc
